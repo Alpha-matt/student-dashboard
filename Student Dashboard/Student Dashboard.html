@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | ISBAT University</title>
+    <link rel="stylesheet" href="portal1.css">
+
+    <style>
+        .quick-links-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .quick-link-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            text-decoration: none;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .quick-link-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-color: #D4AF37;
+        }
+        .quick-link-card h3 {
+            color: #1A1A2E;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        .quick-link-card p {
+            color: #666666;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <div class="sidebar-header">
+                <div class="sidebar-logo">ISBAT</div>
+                <div class="student-name">Namubiru Grace</div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="Student Dashboard.html" class="active">Dashboard</a>
+                <a href="My Courses Page.html">My Courses</a>
+                <a href="fees.html">Fee Statement</a>
+            </nav>
+        </div>
+        <div class="sidebar-footer">
+            &copy; 2026 ISBAT University
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Welcome, Namubiru Grace</h1>
+                <p>Today's Date: Wednesday, 18 November 2026</p>
+            </div>
+        
+            <span style="background-color: #EAF3DE; color: #27500A; padding: 6px 14px; border-radius: 20px; font-weight: bold; font-size: 13px; display: inline-block;">
+                Active
+            </span>
+        </header>
+
+    
+        <section class="metrics-container">
+            <div class="metric-card">
+                <h3>Current GPA</h3>
+                <div class="value">4.62 / 5.0</div>
+            </div>
+            <div class="metric-card">
+                <h3>Credit Hours</h3>
+                <div class="value">48 Credits</div>
+            </div>
+            <div class="metric-card">
+                <h3>Fee Balance</h3>
+                <div class="value">UGX 0</div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2 class="section-title">Quick Links</h2>
+            <div class="quick-links-grid">
+                <a href="dashboard.html" class="quick-link-card">
+                    <h3>Dashboard</h3>
+                    <p>View your overall academic standing and notifications.</p>
+                </a>
+                <a href="courses.html" class="quick-link-card">
+                    <h3>My Courses</h3>
+                    <p>Access enrolled modules, status, and weekly timetable.</p>
+                </a>
+                <a href="fees.html" class="quick-link-card">
+                    <h3>Fee Statement</h3>
+                    <p>Check payment history, balances, and tuition invoices.</p>
+                </a>
+                <a href="profile.html" class="quick-link-card">
+                    <h3>Update Profile</h3>
+                    <p>Manage personal contact details and security settings.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
